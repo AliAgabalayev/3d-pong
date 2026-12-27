@@ -2,6 +2,8 @@
 
 Table tennis you play with a hair comb. Glue two paper markers on it, stand in front of your webcam, and the comb becomes your racket.
 
+<img src="demo.gif" width="360" alt="Winning the last point of a match with the comb">
+
 ## You need
 
 - Linux and a webcam
