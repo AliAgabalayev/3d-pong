@@ -116,7 +116,7 @@ const AZ := {
 	"Keep the ball in play": "Topu oyunda saxla",
 	"Hit with the red (front) side": "Qırmızı (ön) üzlə vur",
 	"Hit with the black (back) side": "Qara (arxa) üzlə vur",
-	"Go low first, then brush up": "Əvvəl aşağı endir, sonra yuxarı sürt",
+	"Go low first, then brush up": "Aşağı endir, sonra yuxarı sürt",
 	"Open the face, then cut down": "Üzü yuxarı aç, aşağı kəs",
 	"Smash": "Smaş",
 	"Hit the high ball hard": "Hündür topu sərt vur",
